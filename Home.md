@@ -1,13 +1,15 @@
 # Bem vindo a wiki Tagarelas
 
-Passos necessários para iniciar o trabalho:.
+Antes de começar: Faça os cursos de Symfony2 que disponibilizamos nos links abaixo:
 
-1. Clone o diretório tagarelas_php no branch mais atual.
+Passos necessários para iniciar o trabalho, caso conheça o Symfony2:
+
+1. Clone o diretório tagarelas_php (preferencialmente no último branch).
 2. Instale o software [composer](https://getcomposer.org).
-3. Instale o PHP
+3. Instale o PHP, apache2 e o Postgres SQL em seu equipamento, seguindo as instruções do seu sistema operacional.
 4. Reconstrua a base de banco de dados através da tela de linha de comando no diretório do projeto: 
-Importante: O seu sistema de banco de dados Postgres Server já deve estar instalado e verifique a senha do config para que não haja erro de execução. 
 
+**Importante:** _No seu sistema de banco de dados Postgres Server, altere a senha do usuário POSTGRES para 123456 para que não haja erro de execução._ 
 
 Windows:
 
@@ -16,4 +18,3 @@ Windows:
 Linux ou Mac:
 
     sudo php bin/console doctrine:schema:update --force
-
