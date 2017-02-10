@@ -9,6 +9,11 @@ Passos necessários para iniciar o trabalho, caso conheça o Symfony2:
 3. Instale o PHP, apache2 e o Postgres SQL em seu equipamento, seguindo as instruções do seu sistema operacional.
 4. Reconstrua a base de banco de dados através da tela de linha de comando no diretório do projeto: 
 
+Passos necessários para iniciar o trabalho e não conhece o Symfony2:
+
+1. Faça o treinamento que está na Wiki
+2. Sigas os passos acima.
+
 **Importante:** _No seu sistema de banco de dados Postgres Server, altere a senha do usuário **postgres** para **123456** para que não haja erro de execução._ 
 
 Windows:
