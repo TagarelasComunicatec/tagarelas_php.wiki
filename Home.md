@@ -19,8 +19,8 @@ Passos necessários para iniciar o trabalho e não conhece o Symfony2:
 
 Windows:
 
-    php bin/console doctrine:schema:update --force
+    php bin/console doctrine:schema:update --force --em=tagarelas
 
 Linux ou Mac:
 
-    sudo php bin/console doctrine:schema:update --force
+    sudo php bin/console doctrine:schema:update --force --em=tagarelas
