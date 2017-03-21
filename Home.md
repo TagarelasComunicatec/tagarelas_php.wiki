@@ -12,7 +12,7 @@ Passos necessários para iniciar o trabalho, caso conheça o Symfony2:
 
 Passos necessários para iniciar o trabalho e não conhece o Symfony2:
 
-1. Faça o treinamento que está na Wiki
+1. Faça o treinamento que está no diretório treinamento do projeto.
 2. Sigas os passos acima.
 
 **Importante:** _No seu sistema de banco de dados Postgres Server, altere a senha do usuário **postgres** para **123456** para que não haja erro de execução._ 
