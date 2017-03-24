@@ -34,4 +34,4 @@ Linux ou Mac:
 
 [1]: https://www.igniterealtime.org/projects/openfire
 [2]: http://download.igniterealtime.org/openfire/docs/latest/documentation/install-guide.html
-[3]: https://solidfoundationwebdev.com/blog/posts/how-to-install-postgresql-using-brew-on-osx)
+[3]: https://solidfoundationwebdev.com/blog/posts/how-to-install-postgresql-using-brew-on-osx
