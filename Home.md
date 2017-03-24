@@ -1,6 +1,6 @@
 # Bem vindo a wiki Tagarelas
 
-Antes de começar: Faça os cursos de Symfony2 que disponibilizamos nos links abaixo:
+Antes de começar: Faça os cursos de Symfony2 (pptx) que disponibilizamos diretório treinamento:
 
 Passos necessários para iniciar o trabalho, caso conheça o Symfony2:
 
@@ -25,12 +25,6 @@ Passos necessários para iniciar o trabalho, caso conheça o Symfony2:
               
              Linux ou Mac:
                     sudo php bin/console doctrine:schema:update --force 
-
-
-Passos necessários para iniciar o trabalho e não conhece o Symfony2:
-
-1. Faça o treinamento que está no diretório treinamento do projeto.
-2. Sigas os passos acima.
 
 **Importante:** _No seu sistema de banco de dados Postgres Server, altere a senha do usuário **postgres** para **123456** para que não haja erro de execução._ 
 
