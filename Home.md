@@ -7,7 +7,7 @@ Passos necessários para iniciar o trabalho, caso conheça o Symfony2:
 1. Clone o diretório tagarelas_php (preferencialmente no último branch).
 
 2. Instale o software  [**Openfire**][1] e configure o administrador. 
-            (Veja as instruções em [**Openfire/Install Guide**])[2]
+            (Veja as instruções em [**Openfire/Install Guide**][2])
 
 3. Instale o software [composer](https://getcomposer.org).
 
