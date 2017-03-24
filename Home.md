@@ -5,11 +5,15 @@ Antes de começar: Faça os cursos de Symfony2 que disponibilizamos nos links ab
 Passos necessários para iniciar o trabalho, caso conheça o Symfony2:
 
 1. Clone o diretório tagarelas_php (preferencialmente no último branch).
-2. Instale o software  [**Openfire**][1] e configure o administrador. (Veja as instruções em [Openfire/Install Guide][2]
-2. Instale o software [composer](https://getcomposer.org).
-3. Instale o PHP, apache2 e o Postgres SQL em seu equipamento, seguindo as instruções do seu sistema operacional.
+
+2. Instale o software  [**Openfire**][1] e configure o administrador. 
+            (Veja as instruções em [**Openfire/Install Guide**])[2]
+
+3. Instale o software [composer](https://getcomposer.org).
+
+4. Instale o PHP, apache2 e o Postgres SQL em seu equipamento, seguindo as instruções do seu sistema operacional.
    ( no mac siga as instruções em: https://solidfoundationwebdev.com/blog/posts/how-to-install-postgresql-using-brew-on-osx)
-4. Reconstrua a base de banco de dados através da tela de linha de comando no diretório do projeto: 
+5. Reconstrua a base de banco de dados através da tela de linha de comando no diretório do projeto: 
 
 Passos necessários para iniciar o trabalho e não conhece o Symfony2:
 
