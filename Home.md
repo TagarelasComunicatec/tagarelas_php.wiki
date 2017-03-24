@@ -14,7 +14,15 @@ Passos necessários para iniciar o trabalho, caso conheça o Symfony2:
 4. Instale o PHP, apache2 e o Postgres SQL em seu equipamento, seguindo as instruções do seu sistema operacional.
    ( Para instalar Postgres SQL no mac [**clique aqui**][3] ).
 
-5. Reconstrua a base de banco de dados através da tela de linha de comando no diretório do projeto: 
+5. Reconstrua as librarias do Symfony e a base de banco de dados através da tela de linha de comando no diretório do projeto: 
+        a. **composer update**
+        b. Atualize a base de dados do Openfire (*que já deverá estar instalado e sua base criada no Postgres*)
+              Windows:
+                    php bin/console doctrine:schema:update --force 
+              
+             Linux ou Mac:
+                    sudo php bin/console doctrine:schema:update --force 
+
 
 Passos necessários para iniciar o trabalho e não conhece o Symfony2:
 
@@ -23,13 +31,7 @@ Passos necessários para iniciar o trabalho e não conhece o Symfony2:
 
 **Importante:** _No seu sistema de banco de dados Postgres Server, altere a senha do usuário **postgres** para **123456** para que não haja erro de execução._ 
 
-Windows:
 
-    php bin/console doctrine:schema:update --force 
-
-Linux ou Mac:
-
-    sudo php bin/console doctrine:schema:update --force 
 
 
 [1]: https://www.igniterealtime.org/projects/openfire
