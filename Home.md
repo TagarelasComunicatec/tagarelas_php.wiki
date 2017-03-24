@@ -5,6 +5,7 @@ Antes de começar: Faça os cursos de Symfony2 que disponibilizamos nos links ab
 Passos necessários para iniciar o trabalho, caso conheça o Symfony2:
 
 1. Clone o diretório tagarelas_php (preferencialmente no último branch).
+2. Instale o software  [**Openfire**][1] e configure o administrador. (Veja as instruções em [Openfire/Install Guide][2]
 2. Instale o software [composer](https://getcomposer.org).
 3. Instale o PHP, apache2 e o Postgres SQL em seu equipamento, seguindo as instruções do seu sistema operacional.
    ( no mac siga as instruções em: https://solidfoundationwebdev.com/blog/posts/how-to-install-postgresql-using-brew-on-osx)
@@ -24,3 +25,7 @@ Windows:
 Linux ou Mac:
 
     sudo php bin/console doctrine:schema:update --force 
+
+
+[1]: https://www.igniterealtime.org/projects/openfire
+[2]: http://download.igniterealtime.org/openfire/docs/latest/documentation/install-guide.html
