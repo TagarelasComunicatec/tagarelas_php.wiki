@@ -12,7 +12,8 @@ Passos necessários para iniciar o trabalho, caso conheça o Symfony2:
 3. Instale o software [composer](https://getcomposer.org).
 
 4. Instale o PHP, apache2 e o Postgres SQL em seu equipamento, seguindo as instruções do seu sistema operacional.
-   ( no mac siga as instruções em: https://solidfoundationwebdev.com/blog/posts/how-to-install-postgresql-using-brew-on-osx)
+   ( Para instalar Postgres SQL no mac [**clique aqui**][3] ).
+
 5. Reconstrua a base de banco de dados através da tela de linha de comando no diretório do projeto: 
 
 Passos necessários para iniciar o trabalho e não conhece o Symfony2:
@@ -33,3 +34,4 @@ Linux ou Mac:
 
 [1]: https://www.igniterealtime.org/projects/openfire
 [2]: http://download.igniterealtime.org/openfire/docs/latest/documentation/install-guide.html
+[3]: https://solidfoundationwebdev.com/blog/posts/how-to-install-postgresql-using-brew-on-osx)
