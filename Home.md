@@ -17,7 +17,8 @@ Passos necessários para iniciar o trabalho, caso conheça o Symfony2:
 5. Reconstrua as librarias do Symfony e a base de banco de dados através da tela de linha de comando no diretório do projeto: 
         a. **composer update**
         b. Atualize a base de dados do Openfire (*que já deverá estar instalado e sua base criada no Postgres*)
-              Windows:
+
+             Windows:
                     php bin/console doctrine:schema:update --force 
               
              Linux ou Mac:
