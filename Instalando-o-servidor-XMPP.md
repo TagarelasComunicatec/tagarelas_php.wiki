@@ -17,11 +17,11 @@ Veja as instruções na [Documentação Openfire](http://download.igniterealtime
 
 Visão Geral
 
-Para completar a instalação do Openfire, você necessita de cada um dos seguintes passos sejam executados:]
+Para completar a instalação do Openfire, você necessita de cada um dos seguintes passos sejam executados:
 
-Database
-Setup 
-Admin Console
+* Banco de Dados
+* Instalando o Servidor
+* Console do Admininistrador
 
 Estrutura do diretório Openfire:
 
@@ -40,7 +40,7 @@ Estrutura do diretório Openfire:
                        |- documentation/
 
 
-* O diretório **conf ** contém os arquivos de configuração do openfire.
+* O diretório **conf** contém os arquivos de configuração do openfire.
 * O diretório **bin** contém os programas do servidor. Para cada distribuição há executáveis distintos.
 * O diretório **jre** contém o runtime java.
 * O diretório **lib** contém a biblioteca java necessárias para o servidor Openfire.
@@ -48,3 +48,16 @@ Estrutura do diretório Openfire:
 * O diretório **resources/database** contém os arquivos da criação do banco de dados SQL para criar o banco de dados Openfire, assim como os scripts de atualização do banco
 * O diretório **resources/security**  contém as chaves públicas e privadas do Openfire par suportar conexões SSL seguras.
 * O diretório **documentation** contém toda a documentação do servidor.
+
+## Banco de Dados
+Openfire pode carregar seus dados em um banco de dados interno ou você pode usar um banco de dados externo, no nosso caso POSTGRESQL. Para proceder com a instalação do Openfire, o servidor de banco de dados deve estar pronto ( no nosso caso, o database **tagarelas**, no POSTGRESQL).
+
+## Configurando o servidor
+No endereço http://localhost:9090 o servidor Openfire, no primeiro acesso, realiza o setup inicial do sistema.
+
+## Console do administrador
+Após completar os passos anteriores, Openfire estará configurado e você pode usá-lo no console do administrador( http://localhost:9090) e configurá-lo conforme as especificações da rede social tagarelas.
+
+
+
+
