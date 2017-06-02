@@ -40,4 +40,11 @@ Estrutura do diretório Openfire:
                        |- documentation/
 
 
-
+* O diretório **conf ** contém os arquivos de configuração do openfire.
+* O diretório **bin** contém os programas do servidor. Para cada distribuição há executáveis distintos.
+* O diretório **jre** contém o runtime java.
+* O diretório **lib** contém a biblioteca java necessárias para o servidor Openfire.
+* O diretório **plugins** contém aplicativos do tipo plugin. Por default Openfire instala esses plug-ins através do administrador baseado em Web (http://localhost:9090) em seu computador.
+* O diretório **resources/database** contém os arquivos da criação do banco de dados SQL para criar o banco de dados Openfire, assim como os scripts de atualização do banco
+* O diretório **resources/security**  contém as chaves públicas e privadas do Openfire par suportar conexões SSL seguras.
+* O diretório **documentation** contém toda a documentação do servidor.
