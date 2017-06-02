@@ -24,19 +24,20 @@ Setup
 Admin Console
 
 Estrutura do diretório Openfire:
-openfire/
- ````````|- readme.html````````
- ````````|- license.html````````
- ````````|- conf/````````
- ````````|- bin/````````
- ````````|- jre/````````
- ````````|- lib/````````
- ````````|- plugins/````````
-     ````````|- admin/````````
- ````````|- resources/````````
-     ````````|-database/````````
-     ````````|-security/````````
- ````````|- documentation/````````
+
+        openfire/
+                  |- readme.html
+                  |- license.html
+                  |- conf/
+                  |- bin/
+                  |- jre/
+                  |- lib/
+                  |- plugins/
+                       |- admin/
+                  |- resources/
+                       |-database/
+                       |-security/
+                       |- documentation/
 
 
 
