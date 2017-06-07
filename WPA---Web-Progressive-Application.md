@@ -33,9 +33,59 @@ Pergunte a si mesmo:
 2. Que componentes UI (User Interface) são necessários para sua app shell?
 3. Que recursos suportados serão necessários para sua app shell? (e.g. imagens, Javascript, estilos, etc).
 
-[Imagem de um telefone celular com o primeiro aplicativo](https://codelabs.developers.google.com/codelabs/your-first-pwapp/img/166c3b4982e4a0ad.png)
+![Imagem de um telefone celular com o primeiro aplicativo](https://codelabs.developers.google.com/codelabs/your-first-pwapp/img/166c3b4982e4a0ad.png)
 
 ## 4. Implementando um App Shell
+
+Existem várias maneiras de começar um projeto, e geralmente o Google recomenda o [Web Starter Kit](https://developers.google.com/web/tools/starter-kit/). Mas nesse caso, para manter o projeto o mais simples possível e concentrar nos WPA, existem recursos disponíveis de maior facilidade.
+
+### Criando o HTML para um App Shell
+
+**Componentes necessários para criar um exemplo de aplicação simples:**
+
+1. Header com um titulo e botões add/refresh.
+2. Container para rotinas estrangeiras.
+3. Uma template.
+4. Caixa de diálogo para adicionar novas cidades.
+5. Uma imagem  indicador de Loading.
+
+Crie uma página índex.html com o seguinte código:
+
+    <!DOCTYPE html>
+    <html>
+    <head>
+      <meta charset="utf-8">
+      <meta http-equiv="X-UA-Compatible" content="IE=edge">
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <title>Weather PWA</title>
+      <link rel="stylesheet" type="text/css" href="styles/inline.css">
+    </head>
+    <body>
+      <header class="header">
+          <h1 class="header__title">Weather PWA</h1>
+          <button id="butRefresh" class="headerButton"></button>
+          <button id="butAdd" class="headerButton"></button>
+      </header>
+
+      <main class="main">
+        <div class="card cardTemplate weather-forecast" hidden>
+        </div>
+      </main>
+
+      <div class="dialog-container">
+  
+      </div>
+
+      <div class="loader">
+         <svg viewBox="0 0 32 32" width="32" height="32">
+           <circle id="spinner" cx="16" cy="16" r="14" fill="none"></circle>
+        </svg>
+      </div>
+
+      <!-- Insert link to app.js here -->
+    </body>
+    </html>
+ 
 
 
 
