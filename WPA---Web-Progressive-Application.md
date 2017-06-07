@@ -97,15 +97,35 @@ Para trabalhar é preciso incluir o código app em javascript (scripts/app.js). 
 5. Um método para interagir os cartões correntes e chamar app.getForecast para obter os dados mais recentes de previsão do tempo (app.updateForecasts).
 6. Alguns dados fake (initialWeatherForecas) para testes.
 
-### Colocando tudo junto e preparar o teste
+## 5. Colocando tudo junto e preparar o teste
 
 1. Para ver como os dados de previsão de tempo é renderizados, descimente as seguintes linhas no final de seu arquivo índex.html:
 
-    <!--<script src="scripts/app.js" async></script>--> 
+    **script src="scripts/app.js" async** 
 
 2. Após isso descomente a seguinte linha no final do arquivo _**app.js**_  
     
-    // app.updateForecastCard(initialWeatherForecast);
+    **app.updateForecastCard(initialWeatherForecast);**
+
+Recarrege sua aplicação. O resultado deve ser facilmente formatado com os dados fakes.
+
+![Imagem da aplicação de previsão do tempo](https://codelabs.developers.google.com/codelabs/your-first-pwapp/img/166c3b4982e4a0ad.png).
+
+## 6. Usar o service workers para cachear a App Shell.
+
+WPA precisa ser rápido, e instalável, que significa que a aplicação poderá trabalhar online, offline, e dentro de intermitências, conexões lentas (e.g. [Facebook](www.facebook.com)). Para melhorar isso, necessitamos cachear a app shell usando service worker.
+
+Para se familiar com service worker, existe uma compreensão básica lendo [Introdução de Services Workers](https://developers.google.com/web/fundamentals/primers/service-worker/) sobre como ele pode ser feito, como funciona seu ciclo de vida e mais. Uma vez completado esse código teste, certifique-se do seu funcionamento através do [Debugging do Service Workers](http://goo.gl/jhXCBy), para um mergulho maior dentro do trabalho com Service Workers.
+
+Os recursos fornecidos pelos Service Workers devem ser convidados como uma PA, e adicionados somente _**se suportados pelo navegador**_. E.g., com os Service Workers, você pode armazenar em cache o shell e os dados para seu aplicativo, de modo que esteja disponível mesmo quando a rede não estiver. Quando os Service Workers não são suportados, o código off-line não é chamado, e o usuário obtém uma visão comum do aplicativo. Usar a detecção de recursos para fornecer aprimoramento progressivo tem pouca sobrecarga e não vai quebrar em navegadores mais antigos que não suportam esse recurso.
+
+<font backcolor = "light green">
+Lembre-se: a funcionalidade do Service Workers só está disponível nas páginas acessadas via HTTPS (http:localhost) e equivalentes também funcionarão, para facilitar testes). Para saber mais sobre o funcionamento desta restrição, confira [Preferências de segurança de Services Workers](http://www.chromium.org/Home/chromium-security/prefer-secure-origins-for-powerful-new-features).
+</font>
+
+
+
+
 
 
 
