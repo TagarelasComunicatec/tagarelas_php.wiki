@@ -154,6 +154,46 @@ Para carregar as páginas dentro do serviço offline, adicione as linhas no arqu
        );
     });
 
+Abaixo você pode usar Dev Tools para compreender e debugar Service Workers. Antes de recarregar sua página abra **Dev Tools**, selecione **Service Workers** dentro de **Application**. Você deverá ver o seguinte conteúdo:
+
+![](https://codelabs.developers.google.com/codelabs/your-first-pwapp/img/ed4633f91ec1389f.png)
+
+Você verá uma página em branco como acima, Isto significa que a página corrente não possui nenhum Service Workers registrado. 
+
+Recarregue sua página. O Service Workers deve parecer como abaixo:
+
+![](https://codelabs.developers.google.com/codelabs/your-first-pwapp/img/bf15c2f18d7f945c.png)
+
+Adicione um **activate** event listener seguindo o evento **install** dentro do seu arquivo s_**ervice-worker,js**_:
+
+    self.addEventListener('activate', function(e) {
+         console.log('[ServiceWorker] Activate');
+    });
+
+O evento activate deverá alterar o conteúdo da pagina dev tools:
+
+![](https://codelabs.developers.google.com/codelabs/your-first-pwapp/img/1f454b6807700695.png)
+
+Atenção, em virtude de estar realizando testes é possível que você tenha no seu dev tools o seguinte erro:
+
+![](https://codelabs.developers.google.com/codelabs/your-first-pwapp/img/b1728ef310c444f5.png)
+
+Agora expanda o **activate** event listener para incluir alguma lógica para alterar o cache. Altere o seu código com as linhas seguintes:
+
+    self.addEventListener('activate', function(e) {
+         console.log('[ServiceWorker] Activate');
+         e.waitUntil(
+            caches.keys().then(function(keyList) {
+                return Promise.all(keyList.map(function(key) {
+                    if (key !== cacheName) {
+                        console.log('[ServiceWorker] Removing old cache', key);
+                        return caches.delete(key);
+                    }
+                }));
+            })
+        );
+        return self.clients.claim();
+    }); 
 
 
 
