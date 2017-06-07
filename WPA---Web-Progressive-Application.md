@@ -49,7 +49,7 @@ Existem várias maneiras de começar um projeto, e geralmente o Google recomenda
 4. Caixa de diálogo para adicionar novas cidades.
 5. Uma imagem  indicador de Loading.
 
-Crie uma página índex.html com o seguinte código:
+Crie uma página índex.html com o seguinte código [( Arquivos Fontes)](https://github.com/googlecodelabs/your-first-pwapp/archive/master.zip):
 
     <!DOCTYPE html>
     <html>
@@ -85,9 +85,27 @@ Crie uma página índex.html com o seguinte código:
       <!-- Insert link to app.js here -->
     </body>
     </html>
- 
 
+### JavaScript para esse código
 
+Para trabalhar é preciso incluir o código app em javascript (scripts/app.js). Nele estão:
+
+1. um objeto app que contém algumas das chaves necessárias para a aplicação.
+2. Events Listeners para todos os botões dentro do <header> (add/refresh) e o botão de adicionar cidades (add/cancel).
+3. um método para adicionar vou atualizar cartões do tempo (Forecast Cards).
+4. Um método para obter os dados mais recentes de precisão do tempo da base de dados pública de previsão do tempo (app.Forecast).
+5. Um método para interagir os cartões correntes e chamar app.getForecast para obter os dados mais recentes de previsão do tempo (app.updateForecasts).
+6. Alguns dados fake (initialWeatherForecas) para testes.
+
+### Colocando tudo junto e preparar o teste
+
+1. Para ver como os dados de previsão de tempo é renderizados, descimente as seguintes linhas no final de seu arquivo índex.html:
+
+    <!--<script src="scripts/app.js" async></script>--> 
+
+2. Após isso descomente a seguinte linha no final do arquivo _**app.js**_  
+    
+    // app.updateForecastCard(initialWeatherForecast);
 
 
 
