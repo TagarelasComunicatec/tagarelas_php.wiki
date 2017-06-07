@@ -119,9 +119,40 @@ Para se familiar com service worker, existe uma compreensão básica lendo [Intr
 
 Os recursos fornecidos pelos Service Workers devem ser convidados como uma PA, e adicionados somente _**se suportados pelo navegador**_. E.g., com os Service Workers, você pode armazenar em cache o shell e os dados para seu aplicativo, de modo que esteja disponível mesmo quando a rede não estiver. Quando os Service Workers não são suportados, o código off-line não é chamado, e o usuário obtém uma visão comum do aplicativo. Usar a detecção de recursos para fornecer aprimoramento progressivo tem pouca sobrecarga e não vai quebrar em navegadores mais antigos que não suportam esse recurso.
 
-<font backcolor = "light green">
-Lembre-se: a funcionalidade do Service Workers só está disponível nas páginas acessadas via HTTPS (http:localhost) e equivalentes também funcionarão, para facilitar testes). Para saber mais sobre o funcionamento desta restrição, confira [Preferências de segurança de Services Workers](http://www.chromium.org/Home/chromium-security/prefer-secure-origins-for-powerful-new-features).
-</font>
+
+_**Lembre-se: **a funcionalidade do Service Workers só está disponível nas páginas acessadas via HTTPS (http:localhost) e equivalentes também funcionarão, para facilitar testes). Para saber mais sobre o funcionamento desta restrição, confira [Preferências de segurança de Services Workers](http://www.chromium.org/Home/chromium-security/prefer-secure-origins-for-powerful-new-features)._
+
+### Restrar o Service Worker se ele está disponível
+
+O primeiro passo para fazer uma aplicação trabalhar off-line  é registrar o Service Worker, um script que necessita de uma nacionalidade em backgound sem a necessite de abrir uma página web ou interação do usuário.
+
+São dois passos simples:
+
+1. Avisar o browser para registrar o arquivo JavaScript com um Service Worker.
+2. Criar um arquivo Javascript contendo o Service Worker.
+
+Para checar se o browser suporta Service Workers, e se le tem, registre o Service Worker. Adiciona o seguinte código no arquivo app.js ( **após o comentário TODO add server worker code here **)
+
+    if ('serviceWorker' in navigator) {
+       navigator.serviceWorker
+             .register('./service-worker.js')
+             .then(function() { console.log('Service Worker Registered'); });
+    }
+
+Para carregar as páginas dentro do serviço offline, adicione as linhas no arquivo service-worker.js
+
+    var cacheName = 'weatherPWA-step-6-1';
+    var filesToCache = [];
+
+    self.addEventListener('install', function(e) {
+       console.log('[ServiceWorker] Install');
+        e.waitUntil(
+             caches.open(cacheName).then(function(cache) {
+                console.log('[ServiceWorker] Caching app shell');
+             return cache.addAll(filesToCache);
+        })
+       );
+    });
 
 
 
