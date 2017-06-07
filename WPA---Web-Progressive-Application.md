@@ -217,9 +217,27 @@ Finalmente, (Ufaaa....) altere a lista de arquivos necessários para a app shell
         '/images/wind.png'
     ];
 
+### Carregar o App Shell do cache.
 
+Service Workers fornece a capacidade de interceptar pedidos feitos a partir da nossa WPA e identifica-los no serviço técnico. Isso significa que podemos determinar como queremos lidar com o pedido e potencialmente servir a essa própria resposta em cache.
 
+Por exemplo:
 
+De:
+    self.addEventListener('fetch', function(event) {
+        // Do something interesting with the fetch here
+    });
+
+Para:
+
+    self.addEventListener('fetch', function(e) {
+        console.log('[ServiceWorker] Fetch', e.request.url);
+        e.respondWith(
+           caches.match(e.request).then(function(response) {
+           return response || fetch(e.request);
+        })
+      );
+    });
 
 
 
