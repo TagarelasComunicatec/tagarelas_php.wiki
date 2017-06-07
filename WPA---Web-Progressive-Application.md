@@ -195,6 +195,28 @@ Agora expanda o **activate** event listener para incluir alguma lógica para alt
         return self.clients.claim();
     }); 
 
+Finalmente, (Ufaaa....) altere a lista de arquivos necessários para a app shell. Dentro deste array você precisa incluir todos os arquivos que sua aplicação necessita, incluindo imagens, JavaScript, CSS's, etc. No topo de seu arquivo **service-worker.js**, altere _var filesToCache = []_ para o código:
+
+    var filesToCache = [
+        '/',
+        '/index.html',
+        '/scripts/app.js',
+        '/styles/inline.css',
+        '/images/clear.png',
+        '/images/cloudy-scattered-showers.png',
+        '/images/cloudy.png',
+        '/images/fog.png',
+        '/images/ic_add_white_24px.svg',
+        '/images/ic_refresh_white_24px.svg',
+        '/images/partly-cloudy.png',
+        '/images/rain.png',
+        '/images/scattered-showers.png',
+        '/images/sleet.png',
+        '/images/snow.png',
+        '/images/thunderstorm.png',
+        '/images/wind.png'
+    ];
+
 
 
 
