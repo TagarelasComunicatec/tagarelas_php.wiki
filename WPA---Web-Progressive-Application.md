@@ -240,5 +240,21 @@ Para:
     });
 
 
+### Teste novamente
+
+Recarregue o Cache Storage dentro do panel Application de Dev Tools. Expand a seção e a página abaixo deverá ser vista. 
+
+![](https://codelabs.developers.google.com/codelabs/your-first-pwapp/img/ab9c361527825fac.png)
+
+Em seguida retorne para o Service Worker de Dev Tools e habilite o checkbox _**Offline**. Depois o habilite novamente. você deverá ver um aviso amarelo dentro do panel **Network**. Isto indica que você está offline.
+
+![](https://codelabs.developers.google.com/codelabs/your-first-pwapp/img/7656372ff6c6a0f7.png)
+
+Se você carregar a página.... Ela funciona!!! 
+
+![](https://codelabs.developers.google.com/codelabs/your-first-pwapp/img/8a959b48e233bc93.png)
+
+## 7. Suporte para uma  integração nativa.
+
 
  
