@@ -20,7 +20,7 @@ Por outro lado o aplicação shell é similar a um pacote de códigos que você 
 
 ## 2. Por que usar uma arquitetura WPA?
 
-Usando uma estrutura WPA permite focar na velocidade, dando usa aplicação propriedades similares a aplicações nativas: carregando rapidamente e com atualizações regulares sem a necessidade de um aplicativo específico na Play Store.
+Um aplicativo WPA permite focar na velocidade de desenvolvimento, dando a aplicação propriedades similares a aplicações nativas: carregando rapidamente e com atualizações regulares sem a necessidade de um aplicativo específico na Play Store.
 
 ## 3. Arquitetando uma Aplicação Shell(app shell)
 _**[Fonte CodLabs do Google](https://codelabs.developers.google.com/codelabs/your-first-pwapp/#2)**_
