@@ -4,7 +4,7 @@ WPA permite que ao entrar a primeira vez em um browser, o usuário possa criar u
 
 **[Passos para instalar o WPA no Google Chrome](https://codelabs.developers.google.com/codelabs/your-first-pwapp/#1)**
 
-# Arquitetura do shell de sua aplicação
+# Arquitetura do application shell
 
 ## 1. O que é um app shell?
 
