@@ -317,3 +317,53 @@ Par ser reconhecido pelo browser, insira dentro das tags <HEAD></HEAD> do arquiv
 
 ### Melhores Práticas
 
+* Como utilizamos o [Symfony Framework](http://symfony.com), insira no seu arquivo template _**base.html.twig**_, pois ele ser inserido em todas as páginas de seu projeto. Dessa forma, o arquivo _**manifest.json**_ poderá permitir que o usuário possa instalar o app shell a partir de qualquer página.
+
+* No arquivo _**manifest.json**_ _o short_name_ será o nome que constará junto com ícone q na home screen do Android.
+
+* Deve se definir o conjunto de ícones para diferentes telas de Mobiles. O Chrome tentará usar o ícone mais próximo de 48dp, por exemplo 96px em um dispositivo 2x ou 144px para um disposito 3x.
+
+* Lembre-se de incluir um ícone com um tamanho sensível para uma tela inicial e não esqueça de definir o _**background_color**_.
+
+Para maiores informações leia: [Using app install banners](https://developers.google.com/web/fundamentals/engage-and-retain/simplified-app-installs/)
+
+### Adições para elementos da Homescreen no Safari no IOS-X.
+
+Em seu arquivo _**index.html**_ insira as linhas abaixo do final do seu elemento <head>:
+
+      <!-- Add to home screen for Safari on iOS -->
+      <meta name="apple-mobile-web-app-capable" content="yes">
+      <meta name="apple-mobile-web-app-status-bar-style" content="black">
+      <meta name="apple-mobile-web-app-title" content="Weather PWA">
+      <link rel="apple-touch-icon" href="images/icons/icon-152x152.png>
+
+### Criando aplicativo para o Windows Mobile.
+
+Da mesma forma que incluímos os parâmetros para o IOS, abaixo inclua os itens abaixo para mobiles com sistema operacional Windows
+
+    <meta name="msapplication-TileImage" content="images/icons/icon-144x144.png">
+    <meta name="msapplication-TileColor" content="#2F3BA2">
+
+### Testando seu aplicativo
+
+No _**DevTools**_ abra o painel** Manifest** dentro do painel **Application**. Se você adicional as informações do manifesto corretamente, você poderá ver isso analisado e exibido em um formato amigável para esse painel.
+
+Você também pode testar o recurso **Adicionar** a tela inicial desse painel. Clique no botão _**Adicionar a Homescreen**_. Você poderá ver uma mensagem _**"adicionar esse site ao seu shell"**_ abaixo da barra de UL, como na tela abaixo:
+
+![](https://codelabs.developers.google.com/codelabs/your-first-pwapp/img/cbfdd0302b611ab0.png) 
+
+Este é o equivalente de desktop do complemento do dispositivo mobile à tela inicial. A partir teste do acionamento do ícone da aérea de trabalho, você pode ter certeza que os usuários podem adicionar seu aplicativo aos seus dispositivos.
+
+A segunda maneira de testar é via _**Web Server**_ para o Chrome. Com essa abordagem, você carrega seu servidor de desenvolvimento local (em sua área de trabalho ou laptop) a outros computadores e. em seguida, você acessa seu WPA a partir de um dispositivo móvel de trabalho.
+
+**_Importante:_ A abertura de uma porta para acesso remoto é útil para testar esta etapa. mas pode ser bloqueada pelas regras de seu firewall interno ou administrador de rede de seu computador. Portanto, por motivos de segurança, quando você concluir o teste, desative  opção _Acessível na rede local _e reinicie o servidor WPA dentro do seu Chrome.**
+
+Dentro da tela de administração do plugin WP Server, selecione **_Acessible on local network_**:
+
+![](https://codelabs.developers.google.com/codelabs/your-first-pwapp/img/81347b12f83e4291.png)
+
+Reinicie o seu servidor WPA, quando fizer isso, poderá ver uma URL que permite que o aplicativo seja acessado dentro de sua rede interna.
+
+Para o Safari e Internet Explore for Mobile, você pode adicionar a homescreen e verificar o que aparece na tela de splash de seu aplicativo.
+
+
