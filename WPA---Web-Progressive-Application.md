@@ -306,3 +306,14 @@ Crie um arquivo manifest.json na sua tela de trabalho (no caso de nosso laborat�
       "background_color": "#3E4EB8",
       "theme_color": "#2F3BA2"
     }
+
+o arquivo **manifest.json** suporta uma série de ícones, destinados a diferentes tamanhos de tela. No momento da escrita, o Chrome e o Opera Mobil, **os únicos navegadores** que suportam esse arquivo, **não usarão nada menor que _192px_**.
+
+Uma maneira fácil de rastrear como o aplicativo é executado é adicionar uma sequencia de consulta ao parâmetro start_url e, em seguida, usar um conjunto de análise para rastrear a cadeira de consulta. Se você usar esse método, lembrete-se de atualizar  a lista de arquivos armazenados em cache pelo **app shell** para garantir que o arquivo com a sequencia de consulta esteja em cache.
+
+Par ser reconhecido pelo browser, insira dentro das tags <HEAD></HEAD> do arquivo index.html, a referência do arquivo **manifest.json**:
+
+    <link rel="manifest" href="/manifest.json">
+
+### Melhores Práticas
+
