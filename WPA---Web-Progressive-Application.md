@@ -256,5 +256,53 @@ Se você carregar a página.... Ela funciona!!!
 
 ## 7. Suporte para uma  integração nativa.
 
+Digitar URL's muito grandes no teclado mobile pode ser complicado. Com o recurso _**"Adicionar à tela inicial"**_, os usuários podem optar por adicionar um link de atalho nos seus dispositivos, assim como eles instalariam um aplicativo nativo de uma loja, com muito menos trabalho.
 
- 
+### WPA instala banners e adiciona um home screen para o Chrome no Android
+
+Os banners de instalação de aplicativos na Web permitem que seus usuários adicionem rapidamente seu aplicativo da Web na tela de aplicativos do Android, facilitando o acesso e o fechamento do seu aplicativo. Adicionar banners de instalação de aplicativos é fácil e o Chrome lida com a maior parte do trabalho, facilitando o processo de distribuição. Para isso é preciso incluir um arquivo _**manifest**_ (manifest.json) no seu diretório raiz do seu site, com os detalhes sobre o aplicativo.
+
+O _Android Chrome_ usa, então, um conjunto de critérios, incluindo o uso de um service worker, status de SSL e heurísticas de frequencia de vistas para determinar quando mostrar o banner. Alem disso, um usuário pode adiciona-lo manualmente através do botão de menu "Adicionar à tela inicial" no _Android Chrome_.
+
+### Declarando um manifesto.json
+
+O manifesto de WPA é um arquivo json simples que permite que o desenvolvedor, controle como sua aplicação será carregada para o usuário dentro das áreas que eles pode esperar ver a apps ( por exemplo a tela inicial do Mobile), diretamente de forma que o usuário possa carregá-lo a qualquer momento.
+
+No arquivo manifest.json você pode:
+
+* Ter presença na tela inicial do Android.
+* Executar em tela cheia do Android sem uma barra de endereço.
+* Controlar a orienta;ção da tela para uma melhor visualização
+* Definir uma "splash screen"
+
+Crie um arquivo manifest.json na sua tela de trabalho (no caso de nosso laboratório  na página onde se localiza índex.html)
+
+    {
+      "name": "Weather",
+      "short_name": "Weather",
+      "icons": [{
+         "src": "images/icons/icon-128x128.png",
+         "sizes": "128x128",
+         "type": "image/png"
+       }, {
+          "src": "images/icons/icon-144x144.png",
+          "sizes": "144x144",
+          "type": "image/png"
+       }, {
+          "src": "images/icons/icon-152x152.png",
+          "sizes": "152x152",
+          "type": "image/png"
+        }, {
+          "src": "images/icons/icon-192x192.png",
+          "sizes": "192x192",
+          "type": "image/png"
+        }, {
+          "src": "images/icons/icon-256x256.png",
+          "sizes": "256x256",
+          "type": "image/png"
+        }],
+      "start_url": "/index.html",
+      "display": "standalone",
+      "background_color": "#3E4EB8",
+      "theme_color": "#2F3BA2"
+    }
