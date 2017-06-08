@@ -366,4 +366,33 @@ Reinicie o seu servidor WPA, quando fizer isso, poderá ver uma URL que permite 
 
 Para o Safari e Internet Explore for Mobile, você pode adicionar a homescreen e verificar o que aparece na tela de splash de seu aplicativo.
 
+## 8. Deploy para um servidor seguro.
+
+O último passo e executar um deploy de sua aplicação para um servidor HTTPS. Se você não possui um, uma abordagem mais fácil e simples de usar é hospedar o conteúdo estático no Firebase, é muito simples de usar, serve em conteúdo em HTTPS e é suportado por um CDN global.
+
+Veja também: [Page Speed Insight Rules](https://developers.google.com/speed/docs/insights/rules)
+
+**_Importante_**: Esta etapa exige que você tenha o _**Node.js**_ e _**NPM**_ instalado em seu sistema no Servidor. Se não estiver, você pode usar outro provedor de hospedagem que suporte o HTTPS. Utilizamos o Firebase porque redireciona automaticamente usuários de HTTP para HTTPS. Se você usa um provedor diferente, certifique-se que eles sempre são redirecionador para o HTTPS.
+
+
+### Deploy no Firebase
+
+Se você é um novato no Firebase, você necessitará criar uma conta e instalar algumas ferramentas primeiro:
+
+1. crie uma conta [Firebase](https://firebase.google.com/console/)
+2. Instale o Firebase tools via nom
+
+    npm install -g firebase-tools
+
+Uma vez que a conta foi criada e você assinou, você está pronto para o _**Deploy**_
+
+1. crie um novo aplicativo em [Firebase Account](https://firebase.google.com/console/)
+2. Verifique sua conta no Firebase
+3. Inicialize sua aplicação e informe o diretório (Web, no caso do Symfony) do seu servidor: _**Firebase init_**.
+4, Finalmente execute o Deploy de sua aplicação para o Firebase **_Firebase Deploy_**
+5. Está pronto, sua aplicação estará armazenada no domínio:
+
+    https://YOUR-FIREBASE-APP.firebaseapp.com
+
+Maiores detalhes em: [ Firebase Hosting Guide](https://firebase.google.com/docs/hosting/)
 
