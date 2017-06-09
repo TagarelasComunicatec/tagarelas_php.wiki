@@ -26,7 +26,7 @@ Por outro lado o aplicação shell é similar a um pacote de códigos que você 
 Um aplicativo WPA permite focar na velocidade de desenvolvimento, dando a aplicação propriedades similares a aplicações nativas: carregando rapidamente e com atualizações regulares sem a necessidade de um aplicativo específico na Play Store.
 
 ## 3. Arquitetando uma Aplicação Shell(app shell)
-_**[Fonte CodLabs do Google](https://codelabs.developers.google.com/codelabs/your-first-pwapp/#2)**_
+_** Códigos Fonte encontram-se no [CodLabs do Google](https://codelabs.developers.google.com/codelabs/your-first-pwapp/#2) **_
 
 O primeiro passo é quebrar a arquitetura é explorar os componentes do core do app shell
 
